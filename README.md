@@ -378,10 +378,10 @@ The test program verifies:
 - Integrity checking (detects corrupted objects)
 
 **📸 Screenshot 1A:** Output of `./test_objects` showing all tests passing.
-![Phase 1 Tests](screenshots/phase1/Screenshot%202026-04-21%20115334.png)
+![Phase 1 Tests](screenshots/phase1/Screenshot%202026-04-21%20115331.png)
 
 **📸 Screenshot 1B:** `find .pes/objects -type f` showing the sharded directory structure.
-![Phase 1 Sharding](screenshots/phase1/Screenshot%202026-04-21%20115456.png)
+![Phase 1 Sharding](screenshots/phase1/Screenshot%202026-04-21%20115406.png)
 
 ---
 
@@ -412,10 +412,10 @@ The test program verifies:
 - Deterministic serialization (same entries in any order → identical output)
 
 **📸 Screenshot 2A:** Output of `./test_tree` showing all tests passing.
-![Phase 2 Tests](screenshots/phase2/Screenshot%202026-04-21%20115814.png)
+![Phase 2 Tests](screenshots/phase2/Screenshot%202026-04-21%20115531.png)
 
 **📸 Screenshot 2B:** Pick a tree object from `find .pes/objects -type f` and run `xxd .pes/objects/XX/YYY... | head -20` to show the raw binary format.
-![Phase 2 Binary Format](screenshots/phase2/Screenshot%202026-04-21%20115904.png)
+![Phase 2 Binary Format](screenshots/phase2/Screenshot%202026-04-21%20115850.png)
 
 ---
 
